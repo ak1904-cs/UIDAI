@@ -96,44 +96,6 @@ Each view is designed to use the notebook’s analytical outputs directly, and t
 
 The dashboard is production-ready from a code perspective, but it still needs the real UIDAI datasets in `data/raw/` to generate analysis outputs. The repository does not currently include those raw files.
 =======
-# 🇮🇳 UIDAI Data Hackathon 2026  
-## Aadhaar System Maturity, Stress & Governance Intelligence Framework
-
-> Transforming Aadhaar Enrollment & Update Data into Policy-Grade Governance Intelligence
-
----
-
-## 📌 Overview
-
-India’s Aadhaar ecosystem serves over **1.3 billion residents** and has transitioned from an expansion-driven system to a **mature, maintenance-intensive digital infrastructure**.
-
-This project builds a **Governance Intelligence Framework** that transforms raw Aadhaar enrolment and update datasets into:
-
-- System maturity diagnostics  
-- Operational stress indicators  
-- Maintenance burden metrics  
-- Lifecycle-aware forecasting signals  
-- Policy-ready state classifications  
-
-The focus shifts from:
-
-> “How many enrolled?”  
-to  
-> “How efficiently is the system functioning?”
-
----
-
-## 🎯 Problem Statement
-
-Traditional Aadhaar analytics emphasize enrollment volumes. However:
-
-- Demographic updates exceed enrollments by **5–10x** in several states.
-- Update demand shows significantly higher volatility than enrollment.
-- Large states experience disproportionate maintenance stress.
-- Demographic lifecycle shifts predict future biometric update surges.
-
-This project bridges the gap between raw transaction data and governance intelligence.
-
 ---
 
 ## 📊 Datasets Used
@@ -201,29 +163,6 @@ Three key dimensions:
 
 ---
 
-## 📈 Policy-Grade Indicators
-
-### 1️⃣ Aadhaar Maturity Index (AMI)
-Composite normalized maturity score.
-
-### 2️⃣ Update Pressure Index (UPI)
-
-```python
-UPI = log(Updates_total + 1) - log(Enrolments_total + 1)
-```
-
-Measures maintenance intensity.
-
-### 3️⃣ Volatility Stress Index (VSI)
-Coefficient of variation of update pressure over time.
-
-### 4️⃣ Temporal Predictability Score (TPS)
-Lag-based stability metric between enrolment and updates.
-
-All indicators normalized using Min–Max scaling.
-
----
-
 ## 🚨 Governance Classification
 
 States categorized into:
@@ -259,39 +198,6 @@ Each category maps directly to targeted policy actions.
 - Log-based normalization  
 - Rank-based composite scoring  
 - Euclidean anomaly detection  
-
----
-
-## 📂 Project Structure
-
-```
-├── data/
-│   ├── enrolment_dataset.csv
-│   ├── demographic_updates.csv
-│   └── biometric_updates.csv
-│
-├── notebooks/
-│   ├── data_preprocessing.ipynb
-│   ├── analysis_framework.ipynb
-│   └── indicator_engineering.ipynb
-│
-├── outputs/
-│   ├── state_indicators.csv
-│   └── governance_classification.csv
-│
-└── README.md
-```
-
----
-
-## 🚀 Key Contributions
-
-- Shifted Aadhaar analytics from descriptive reporting to governance intelligence  
-- Engineered interpretable policy-grade composite indicators  
-- Integrated volatility-aware capacity diagnostics  
-- Developed anomaly detection for governance irregularities  
-- Enabled lifecycle-based infrastructure forecasting  
-
 ---
 
 ## 🏁 Conclusion
